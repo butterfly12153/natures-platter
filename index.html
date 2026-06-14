@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>natures-platter</title>
+
+    <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- tailwindcss -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- style.css -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="bg-linear-to-t from-[#EFEBE3] to-white mb-8">
+      <!-- nav section -->
+      <section class="container mx-auto">
+        <div class="py-8 justify-between items-center hidden lg:flex">
+          <div>
+            <img src="./image/logo-header.png" alt="" />
+          </div>
+
+          <nav>
+            <ul class="flex text-xl gap-8">
+              <li>Product</li>
+              <li>Services</li>
+              <li>Contact us</li>
+            </ul>
+          </nav>
+
+          <div class="flex items-center gap-8">
+            <div class="flex text-2xl gap-4">
+              <i class="fa-brands fa-sistrix"></i>
+              <i class="fa-solid fa-cart-shopping fa-flip-horizontal"></i>
+            </div>
+            <button class="border py-2 px-6 rounded-lg">Login</button>
+            <button class="border py-2 px-6 rounded-lg">Register</button>
+          </div>
+        </div>
+
+        <!-- For small screen -->
+        <div
+          class="text-3xl container mx-auto flex justify-between items-center py-4 lg:hidden"
+        >
+          <div class="">
+            <img class="w-1/6" src="./image/leaf.png" alt="" />
+          </div>
+          <i class="fa-solid fa-bars" style="color: rgb(10, 132, 71)"></i>
+        </div>
+      </section>
+      <hr class="lg:hidden" />
+
+      <!-- hero section -->
+      <section class="container mx-auto flex flex-col items-center pt-16">
+        <div class="text-center">
+          <h1 class="text-6xl font-semibold">
+            Freshness
+            <span class="text-green-600">You Can <br />Count</span> On, Prices
+            You’ll Love!
+          </h1>
+          <p class="pt-6 text-3xl text-[#111111] lg:text-xl">
+            Shop your daily essentials at unbeatable prices. From fresh produce
+            to pantry <br />
+            staples, we’ve got you covered every day!
+          </p>
+        </div>
+
+        <div>
+          <img class="w-4/5 mx-auto" src="./image/hero-vegetables.png" alt="" />
+        </div>
+      </section>
+    </header>
+
+    <!-- services -->
+    <section class="container mx-auto py-16">
+      <h1 class="font-bold text-3xl py-4 text-green-700">Services</h1>
+      <div class="flex flex-col gap-8 lg:grid lg:grid-cols-3">
+        <!-- card -->
+        <div class="rounded-2xl p-4 bg-[#EFEBE3] flex flex-col items-center">
+          <div class="">
+            <img
+              class="bg-white rounded-[50%] p-4"
+              src="./image/service.png"
+              alt=""
+            />
+          </div>
+          <p class="py-4 text-xl font-semibold">24/7 Services</p>
+          <p class="text-center">
+            Lorem ipsum dolor sit amet, <br />
+            consectetur adipiscing elit, sed do <br />
+            eiusmod tempor incididunt
+          </p>
+        </div>
+
+        <!-- 2 -->
+        <div class="rounded-2xl p-4 bg-[#EFEBE3] flex flex-col items-center">
+          <div class="">
+            <img
+              class="bg-white rounded-[50%] p-4"
+              src="./image/delivery.png"
+              alt=""
+            />
+          </div>
+          <p class="py-4 text-xl font-semibold">Fast Delivery</p>
+          <p class="text-center">
+            Lorem ipsum dolor sit amet,<br />
+            consectetur adipiscing elit, sed do <br />
+            eiusmod tempor incididunt
+          </p>
+        </div>
+
+        <!-- 3 -->
+        <div class="rounded-2xl p-4 bg-[#EFEBE3] flex flex-col items-center">
+          <div class="">
+            <img
+              class="bg-white rounded-[50%] p-4"
+              src="./image/healthy.png"
+              alt=""
+            />
+          </div>
+          <p class="py-4 text-xl font-semibold">Healthy Products</p>
+          <p class="text-center">
+            Lorem ipsum dolor sit amet, <br />
+            consectetur adipiscing elit, sed do <br />
+            eiusmod tempor incididunt
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Products -->
+    <section class="bg-[#EFEBE3] py-20 my-12">
+      <div class="container mx-auto">
+        <h1 class="font-bold text-3xl py-4 text-green-700">Popular Products</h1>
+        <div class="flex flex-col lg:flex-row gap-8">
+          <!-- flex card -->
+          <div
+            class="bg-linear-to-br from-[#53DB3A] to-white rounded-2xl flex-1"
+          >
+            <div class="px-8 pt-8">
+              <h1 class="text-3xl font-semibold text-white">30% off</h1>
+              <p class="py-4">
+                Discover a world of treats, toys and <br />
+                essentials handpicked for
+              </p>
+              <button class="bg-white p-2 px-8 text-xl font-semibold rounded">
+                Buy Now
+              </button>
+            </div>
+            <div class="flex justify-end">
+              <img class="" src="./image/vegetable-offer.png" alt="" />
+            </div>
+          </div>
+
+          <!-- grid card -->
+          <div
+            class="grid grid-cols-2 gap-4 lg:grid-cols-3 lg:grid-rows-3 flex-2"
+          >
+            <!-- card 1 -->
+            <div class="bg-white flex items-center gap-4 px-4 rounded-2xl p-4">
+              <div>
+                <img
+                  class="bg-[#EFEBE3] rounded-xl"
+                  src="./image/onion.png"
+                  alt=""
+                />
+              </div>
+              <div>
+                <p class="flex gap-2 items-center">
+                  <i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  >4.5
+                </p>
+                <p class="font-semibold text-xl">Onion 1 KG</p>
+                <p class="font-semibold">$39.99</p>
+              </div>
+            </div>
+
+            <!-- 2 -->
+            <div class="bg-white flex items-center gap-4 px-4 rounded-2xl p-4">
+              <div>
+                <img
+                  class="bg-[#EFEBE3] rounded-xl"
+                  src="./image/tomato.png"
+                  alt=""
+                />
+              </div>
+              <div>
+                <p class="flex gap-2 items-center">
+                  <i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  >4.5
+                </p>
+                <p class="font-semibold text-xl">Tomato 500 g</p>
+                <p class="font-semibold">$39.99</p>
+              </div>
+            </div>
+
+            <!-- 3 -->
+            <div class="bg-white flex items-center gap-4 px-4 rounded-2xl p-4">
+              <div>
+                <img
+                  class="bg-[#EFEBE3] rounded-xl"
+                  src="./image/potato.png"
+                  alt=""
+                />
+              </div>
+              <div>
+                <p class="flex gap-2 items-center">
+                  <i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  >4.5
+                </p>
+                <p class="font-semibold text-xl">Potato 1 KG</p>
+                <p class="font-semibold">$39.99</p>
+              </div>
+            </div>
+
+            <!-- 4 -->
+            <div class="bg-white flex items-center gap-4 px-4 rounded-2xl p-4">
+              <div>
+                <img
+                  class="bg-[#EFEBE3] rounded-xl"
+                  src="./image/tomato.png"
+                  alt=""
+                />
+              </div>
+              <div>
+                <p class="flex gap-2 items-center">
+                  <i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  >4.5
+                </p>
+                <p class="font-semibold text-xl">Tomato 500 g</p>
+                <p class="font-semibold">$39.99</p>
+              </div>
+            </div>
+
+            <!-- 5 -->
+            <div class="bg-white flex items-center gap-4 px-4 rounded-2xl p-4">
+              <div>
+                <img
+                  class="bg-[#EFEBE3] rounded-xl"
+                  src="./image/onion.png"
+                  alt=""
+                />
+              </div>
+              <div>
+                <p class="flex gap-2 items-center">
+                  <i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  >4.5
+                </p>
+                <p class="font-semibold text-xl">Onion 1 KG</p>
+                <p class="font-semibold">$39.99</p>
+              </div>
+            </div>
+
+            <!-- 6 -->
+            <div class="bg-white flex items-center gap-4 px-4 rounded-2xl p-4">
+              <div>
+                <img
+                  class="bg-[#EFEBE3] rounded-xl"
+                  src="./image/tomato.png"
+                  alt=""
+                />
+              </div>
+              <div>
+                <p class="flex gap-2 items-center">
+                  <i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  >4.5
+                </p>
+                <p class="font-semibold text-xl">Tomato 500 g</p>
+                <p class="font-semibold">$39.99</p>
+              </div>
+            </div>
+
+            <!-- 7 -->
+            <div class="bg-white flex items-center gap-4 px-4 rounded-2xl p-4">
+              <div>
+                <img
+                  class="bg-[#EFEBE3] rounded-xl"
+                  src="./image/onion.png"
+                  alt=""
+                />
+              </div>
+              <div>
+                <p class="flex gap-2 items-center">
+                  <i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  >4.5
+                </p>
+                <p class="font-semibold text-xl">Onion 1 KG</p>
+                <p class="font-semibold">$39.99</p>
+              </div>
+            </div>
+
+            <!-- 8 -->
+            <div class="bg-white flex items-center gap-4 px-4 rounded-2xl p-4">
+              <div>
+                <img
+                  class="bg-[#EFEBE3] rounded-xl"
+                  src="./image/potato.png"
+                  alt=""
+                />
+              </div>
+              <div>
+                <p class="flex gap-2 items-center">
+                  <i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  >4.5
+                </p>
+                <p class="font-semibold text-xl">Potato 1 KG</p>
+                <p class="font-semibold">$39.99</p>
+              </div>
+            </div>
+
+            <!-- 9 -->
+            <div
+              class="bg-white items-center gap-4 px-4 rounded-2xl p-4 hidden lg:flex"
+            >
+              <div>
+                <img
+                  class="bg-[#EFEBE3] rounded-xl"
+                  src="./image/potato.png"
+                  alt=""
+                />
+              </div>
+              <div>
+                <p class="flex gap-2 items-center">
+                  <i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  >4.5
+                </p>
+                <p class="font-semibold text-xl">Potato 1 KG</p>
+                <p class="font-semibold">$39.99</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Arrival & Offers -->
+    <section class="container mx-auto py-8">
+      <h1 class="font-bold text-3xl py-4 text-green-700">Arrival & Offers</h1>
+      <div class="flex flex-col gap-8 lg:flex-row">
+        <!-- card 1 -->
+        <div
+          class="rounded-2xl bg-[#115414] flex items-center justify-around flex-3"
+        >
+          <div>
+            <div>
+              <img
+                class="rounded-[50%] p-4"
+                src="./image/dawat-logo.png"
+                alt=""
+              />
+            </div>
+            <p
+              class="py-2 px-8 text-center text-xl text-white bg-[#63B76D] rounded-xl"
+            >
+              Cook Exotic Dishes
+            </p>
+            <p class="text-white text-4xl pt-4">
+              UP to <span class="font-bold">20% OFF</span>
+            </p>
+          </div>
+          <div class="pt-8">
+            <img src="./image/dawat-mock-up.png" alt="" />
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div
+          class="rounded-2xl bg-[#102861] flex items-center justify-around flex-2"
+        >
+          <div>
+            <div>
+              <img class="rounded" src="./image/india-gate-logo.png" alt="" />
+            </div>
+            <p
+              class="py-2 px-8 text-center text-xl text-white bg-[#2A4D97] rounded-xl"
+            >
+              World’s No.1 Rice
+            </p>
+            <p class="text-white text-4xl pt-4">
+              UP to <span class="font-bold">40% OFF</span>
+            </p>
+          </div>
+          <div class="pt-8">
+            <img src="./image/india-gate-mock-up.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="bg-[#179800] mt-90 lg:mt-75">
+      <!-- Get Grocery News! -->
+      <div
+        class="container mx-auto flex flex-col items-center gap-10 rounded-2xl p-4 bg-[#EFEBE3] -translate-y-1/2 lg:flex-row lg:justify-around"
+      >
+        <div>
+          <img src="./image/vegetable-busket.png" alt="#" />
+        </div>
+
+        <div class="flex flex-col gap-4 items-center lg:items-start">
+          <h1 class="text-4xl font-semibold text-[#179800] lg:text-black">
+            Get Grocery News!
+          </h1>
+          <p class="text-md">
+            Exclusive training tips, ticks, product deals and more.
+          </p>
+          <input
+            class="bg-white p-4 rounded-lg w-full"
+            type="text"
+            placeholder="Enter Email"
+          />
+          <button class="bg-[#179800] rounded-lg text-white w-fit py-2 px-8">
+            Subscribe
+          </button>
+        </div>
+      </div>
+
+      <div class="container mx-auto">
+        <div
+          class="py-32 pt-0 gap-10 flex flex-col lg:flex-row lg:justify-between lg:items-center"
+        >
+          <div>
+            <div><img src="./image/logo-footer.png" alt="#" /></div>
+            <p class="text-xl pt-4 text-white bg-white-500 opacity-50">
+              Discover a world of treats, toys, and <br />
+              essentials handpicked for your furry <br class="hidden" />
+              friends
+            </p>
+          </div>
+
+          <div>
+            <ul
+              class="flex flex-col gap-4 lg:gap-8 text-xl text-white bg-white-500 opacity-75"
+            >
+              <li>Product</li>
+              <li>Services</li>
+              <li>Contact us</li>
+            </ul>
+          </div>
+
+          <div class="text-xl">
+            <p class="text-white bg-white-500 opacity-75">Follow Us</p>
+            <div class="flex gap-4 pt-4">
+              <i
+                class="fa-brands fa-facebook"
+                style="color: rgb(255, 255, 255)"
+              ></i>
+              <i
+                class="fa-brands fa-instagram"
+                style="color: rgb(255, 255, 255)"
+              ></i>
+              <i
+                class="fa-brands fa-linkedin"
+                style="color: rgb(255, 255, 255)"
+              ></i>
+              <i
+                class="fa-brands fa-youtube"
+                style="color: rgb(255, 255, 255)"
+              ></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
